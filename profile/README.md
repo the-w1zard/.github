@@ -4,6 +4,9 @@
 <img src="../icons/gandalf.png" align="right" width="30%" style="margin: -20px 0 0 20px;">
 
 <h3 style="font-size:26px;" > The Wizard's Staff — <span style="font-size:16px;" > OFFICIAL DOCUMENTATION</span></h3>
+
+---
+
 <p align="left"><em>The most opinionated platform... ever.</em></p>
 <p align="left"><em>Paradoxically... the least opinionated platform... ever.</em></p>
 <p align="left"><em>Trust me... I'm a fucking wizard... 🧙</em></p>
@@ -13,42 +16,157 @@
 <img src="https://img.shields.io/badge/TOTAL LOC - 38,458,434-95ED27?style=flat">
 <img src="https://img.shields.io/badge/TOTAL FILES - 74,921-95ED27?style=flat">
 <img src="https://img.shields.io/badge/DEVS - 1-95ED27?style=flat">
-<img src="https://img.shields.io/badge/FEATURES- UNKNOWN-95ED27?style=flat">
-<img src="https://img.shields.io/badge/REACTS RULES ON HOOKS- 0-95ED27?style=flat">
 <img src="https://img.shields.io/badge/DISRUPTORS- 18+-95ED27?style=flat">
-<img src="https://img.shields.io/badge/MESSAGE QUEUES- 5-95ED27?style=flat">
+<img src="https://img.shields.io/badge/FEATURES- 9850+-95ED27?style=flat">
+<img src="https://img.shields.io/badge/HOOKS- 496-95ED27?style=flat">
+<img src="https://img.shields.io/badge/REACTS RULES ON HOOKS- 0-95ED27?style=flat">
+<img src="https://img.shields.io/badge/MESSAGE QUEUES- 7-95ED27?style=flat">
 <img src="https://img.shields.io/badge//src REQUIREMENTS- 0-95ED27?style=flat">
 <img src="https://img.shields.io/badge/TAILWIND THEMES- 64,000,000,000,000,000,000-95ED27?style=flat">
 <img src="https://img.shields.io/badge/UI COMPONENTS- 3300+-95ED27?style=flat">
 <img src="https://img.shields.io/badge/Route & Comp Themes- 278-95ED27?style=flat">
+<img src="https://img.shields.io/badge/GPU Dev Server- 1-95ED27?style=flat">
+<img src="https://img.shields.io/badge/GLOBALTHIS DEFINED FN/THINGS- 10,011+-95ED27?style=flat">
+<img src="https://img.shields.io/badge/use of (globalThis as any).- 0-95ED27?style=flat">
+<img src="https://img.shields.io/badge/use of (globalThis as any).this.bind(that)- 0-95ED27?style=flat">
 </p>
 <p align="left">VSCode ext:</p>
 <p align="left">
-<img src="https://img.shields.io/badge/THEMES- 251-95ED27?style=flat">
-<img src="https://img.shields.io/badge/SIDEBARS- 160+-95ED27?style=flat">
-<img src="https://img.shields.io/badge/PRODUCT ICONS- 651-95ED27?style=flat">
-<img src="https://img.shields.io/badge/FILE ICONS- 454-95ED27?style=flat">
-<img src="https://img.shields.io/badge/VSCode Extensions- 82+-95ED27?style=flat">
-<img src="https://img.shields.io/badge/FEATURES- SHIT TONNE-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/THEMES- 251-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/SIDEBARS- 160+-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/PRODUCT ICONS- 651-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/FILE ICONS- 454-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/VSCode Extensions- 82+-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/FEATURES- SHIT TONNE-95ED27?style=flat">
 </p>
+<p align="left">The Dark Side Performance Division: </p> 
+<p align="left"><em>"He's a freak, he's a freak... He's supa freakaaayyy!'</em></p>
+<div align="left">
+<div align="left">
+    <img src="https://img.shields.io/badge/WAL KVDB- 1 BOP-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/WAL RDB- 1 BOP-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/WAL TDB- 1 BOP-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/KV IDB- 1 BOP-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/NON RAPTOR MSG Q- 3 to 7.8 BOPS-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/3x RAPTOR MSG Qs- 3 TO 3.5 BOPS-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/SIGNALS - 2X-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/RAPTOR SIGNALS - 40x to 188,000x-95ED27?style=flat">
+    <img src="https://img.shields.io/badge/O3 - 3 to 7.8 BOPS-95ED27?style=flat">
+</div>
+<details style="font-size: 14.5px;"><summary><strong><span style="font-size: 16px; font-family: monospace"><em>**asterisks**</em></span> </strong></summary>
+
+<div style="font-family: monospace">
+
+Ofcourse there is going to be an astericks section in relation to the above metrics, since some of it does need explaining before people start **freakkkiinng out mannnnn**.
+
+- at the time of writing
+- BOP = billions of ops per sec
+- MOP = millions of ops per sec
+- included deltas are based on workloads
+- the x identifiers used for the signals solution signifies multiplicator over the current top performing solutions
+- raptors = disruptors
+- the extreme paths are limited to the performance division of the platform only
+
+Most importantly I actually have a lot more to put up... the only reason why I haven't is becasue of the facts that I can't find the bench results I had when I ran it, and after a cursory view, did not find the benches to re run them at the time of writing. I got a lot going on, but I will try to add more up there since I know for every person that will hate this section... there will be a person who loves it. 
+
+AND... after reading the numbers and your about to say something along the lines of, 'Those metrics are just... cannot happen in the realm of possibility...'.
+
+I... don't want my solutions to win, as it is just one more thing for me to build and obsess about as the dark side... and this is so on point to refrencing just that... 
+
+I obsessed over it to the point where it was all consuming. 1000's and 1000's of bench runs, if you think that there are a lot of bench results in the dark sides docs... ha, that is but a tiny fraction. JUST THE AMOUNT OF BENCHES ALONE... 
+
+Because if your thinking... 'Fuck off, that metric is so far off from the rest of the industry... it is obviously an error', do you really think I TOO, didn't have those same thoughts? 100's, if not 1000's of benches and harnesses were made. 
+
+It consumed me to the point where, I can confidently say that... I have probably benched javascripts most basic primitives more than any other, if not the most... I would be speechless if I weren't number 2 globally. THAT is how much the dark side consumed me. Not so much the metrics, but instead of that it was more about chasing after the idea of making the code as effecient as it can be, because the two come hand in hand. And it went so far as where I took it to some demented levels. 
+
+The dark side alone, despite having no other reason in re-writing the code, except to make it faster/more effecient... was completely redone... I want to say atleast a half dozen times. There was nothing wrong with the code... I just obsesed over every... single... line of code, and there are a lot of them. 
+
+If you are reading this, I implore you to head over to the dark sides docs. I go over methodology, bench results, bench harnesses, the bench and even the solutions themselves are all available for you to paste into a project and go nuts benching them.
+
+It got SOOO demented that... in the making of the dark side ALONE... 130+ disruptors were made, tested, benched... benched again... benched again... THAT'S FUCKING WHY I DO NOT WANT MY SOLUTIONS TO WIN, SO IF YOUR SITTING THERE, 'bah, this asshole is full of shit... 188_000x more performant than...'... Bruh, you do not even want to know... just how many different signals solutions I made before finally landing on the one thats in the dark side... I got shit to do, lol, think about just the amount of docs I need to fucking write and if you are sitting there thinking this... PLEASE, truly I beg you, start writing code and creating solution SO I DONT HAVE TO. 
+
+I don't even agree with how the industry conducts benching... it is so misleading, it isn't even funny. In addition to the fact that... I need... to leave... this section of the codebase the fuck alone... I wasn't joking about the all consuming part. I feel like a fucking drug addict, 'just... just one more bench man...' thinking... THAT is where it is going to end... but it's not. 
+
+> Mr. Wizard, how freaky are we really going to get here in the dark side?
+
+I'm so glad you asked :D...
+
+```tsx
+// Hold my beer... 
+// BRING IT TYPESCRIPT! 
+// *proceeds to 4x both, alien and preact with the following war crimes, then proceeds to slam it into production...*
+export class Signal<T = A> implements SourceNode { 
+  constructor(value: T) { 
+    (this as A)['flags'] = MUTABLE; 
+    (this as A)['version'] = 0;  
+    (this as A)['targets'] = undefined;  
+    (this as A)['targetsTail'] = undefined;  
+    (this as A)['value'] = value;  
+    (this as A)['get'] = (): T => {
+      if (activeTarget !== undefined) { track(this, activeTarget);  }
+      return (this as A)['value'] as T;
+    }
+    (this as A)['peek'] = (): T => {  return (this as A)['value']; }
+    (this as A)['set'] = (value: T): V => {
+      if ((this as A)['value'] === value ) return;
+      (this as A)['value'] = value;
+      (this as A)['version'] = ++cycle;
+      const target = (this as A)['targets']
+      if (target === undefined) { return; }
+      const subscriber = target.target;
+      if (target.nextTarget === undefined && batchDepth === 0 && !isFlushing) {
+        const subFlags = subscriber['flags'];
+        if ((subFlags & WATCHING) !== NONE) {
+          const effect = subscriber as Effect;
+          effect['flags'] |= DIRTY;
+          effect['runEffect']();
+          return;
+        }
+        if ((subFlags & COMPUTED) !== NONE &&  (subFlags & (DIRTY | PENDING | DISPOSED)) === NONE &&  (subscriber as Computed<U>)['targets'] === undefined ) {
+          subscriber['flags'] = subFlags | PENDING;
+          return;
+        }
+      }
+      propagate(target);
+      if (batchDepth === 0 && !isFlushing && effectHead !== undefined) { flushEffects(); }
+    }
+    (this as A)['dispose'] = (): V => {
+      clearSources(this as U as SubscriberNode);
+      clearTargets(this);
+    }
+  }
+}
+```
+
+No further commentary.
+
+</div>
+
+</details>
+
+</div>
+</div>
+
+<br />
 <p align="left">Small but powerful repos worth checking out:</p>
 <p align="left">
 
-- [![🧙 ALIAS TYPES](https://img.shields.io/badge/Alias%20Types-95ED27.svg?style=flat&logo=typescript)](https://github.com/the-w1zard/alias_types) <a href="https://www.npmjs.com/package/@the-w1zard/alias_types"> <img src="./icons/npm.png" alt="alias_types" width="20" height="20"></a>
-- [![🧙 MESSAGE QUEUE](https://img.shields.io/badge/%F0%9F%A7%99%20Message%20Queue-545454.svg?style=flat)](https://github.com/the-w1zard/mq) <a href="https://www.npmjs.com/package/@the-w1zard/mq"><img src="./icons/npm.png" alt="app_store" width="20" height="20"></a>
-- [![🧙 DX](https://img.shields.io/badge/%F0%9F%A7%99%20DX-95ED27.svg?style=flat)](https://github.com/the-w1zard/dx) <a href="https://www.npmjs.com/package/@the-w1zard/dx"><img src="./icons/npm.png" alt="dx" width="20" height="20"></a>
-- [![🧙 Sometimes,%20my%20genius...%20It%20generates%20gravity.](https://img.shields.io/badge/%F0%9F%A7%99%20Sometimes,%20my%20genius...%20It%20generates%20gravity.-545454.svg?style=flat)](https://github.com/user-attachments/assets/2bd8f317-7410-4dc0-a619-afd67b21fac2) <a href="https://github.com/user-attachments/assets/2bd8f317-7410-4dc0-a619-afd67b21fac2"><img src="./icons/npm.png" alt="dx" width="20" height="20"></a>
-- [![🧙 TEMPORAL SHIFT](https://img.shields.io/badge/%F0%9F%A7%99%20Temporal%20Shift-95ED27.svg?style=flat)](https://github.com/the-w1zard/temporal_shift) <a href="https://www.npmjs.com/package/@the-w1zard/temporal_shift"><img src="./icons/npm.png" alt="temporal_shift" width="20" height="20"></a>
-- [![🧙 THE CLOUD](https://img.shields.io/badge/%F0%9F%A7%99%20The%20Cloud-545454.svg?style=flat)](https://github.com/the-w1zard/the_cloud) <a href="https://www.npmjs.com/package/@the-w1zard/the-cloud"><img src="./icons/npm.png" alt="app_store" width="20" height="20"></a>
-- [![🧙 THE REGISTRY](https://img.shields.io/badge/%F0%9F%A7%99%20The%20Registry-95ED27.svg?style=flat)](https://github.com/the-w1zard/the-registry) <a href="https://www.npmjs.com/package/@the-w1zard/the-registry"><img src="./icons/npm.png" alt="app_store" width="20" height="20"></a>
-- [![🧙 THE WIZARD SIGNALS](https://img.shields.io/badge/%F0%9F%A7%99The%20Wizard%20Signals-545454.svg?style=flat)](https://github.com/the-w1zard/signals) <a href="https://www.npmjs.com/package/@the-w1zard/signals"><img src="./icons/npm.png" alt="app_store" width="20" height="20"></a>
+- [![🧙 ALIAS TYPES](https://img.shields.io/badge/Alias%20Types-95ED27.svg?style=flat&logo=typescript)](https://github.com/the-w1zard/alias_types) <a href="https://www.npmjs.com/package/@the-w1zard/alias_types"> <img src="../icons/icons/npm.png" alt="alias_types" width="20" height="20"></a>
+- [![🧙 MESSAGE QUEUE](https://img.shields.io/badge/%F0%9F%A7%99%20Message%20Queue-545454.svg?style=flat)](https://github.com/the-w1zard/mq) <a href="https://www.npmjs.com/package/@the-w1zard/mq"><img src="../icons/icons/npm.png" alt="app_store" width="20" height="20"></a>
+- [![🧙 DX](https://img.shields.io/badge/%F0%9F%A7%99%20DX-95ED27.svg?style=flat)](https://github.com/the-w1zard/dx) <a href="https://www.npmjs.com/package/@the-w1zard/dx"><img src="../icons/icons/npm.png" alt="dx" width="20" height="20"></a>
+- [![🧙 Sometimes,%20my%20genius...%20It%20generates%20gravity.](https://img.shields.io/badge/%F0%9F%A7%99%20Sometimes,%20my%20genius...%20It%20generates%20gravity.-545454.svg?style=flat)](https://github.com/user-attachments/assets/2bd8f317-7410-4dc0-a619-afd67b21fac2) <a href="https://github.com/user-attachments/assets/2bd8f317-7410-4dc0-a619-afd67b21fac2"><img src="../icons/icons/npm.png" alt="dx" width="20" height="20"></a>
+- [![🧙 TEMPORAL SHIFT](https://img.shields.io/badge/%F0%9F%A7%99%20Temporal%20Shift-95ED27.svg?style=flat)](https://github.com/the-w1zard/temporal_shift) <a href="https://www.npmjs.com/package/@the-w1zard/temporal_shift"><img src="../icons/icons/npm.png" alt="temporal_shift" width="20" height="20"></a>
+- [![🧙 THE CLOUD](https://img.shields.io/badge/%F0%9F%A7%99%20The%20Cloud-545454.svg?style=flat)](https://github.com/the-w1zard/the_cloud) <a href="https://www.npmjs.com/package/@the-w1zard/the-cloud"><img src="../icons/icons/npm.png" alt="app_store" width="20" height="20"></a>
+- [![🧙 THE REGISTRY](https://img.shields.io/badge/%F0%9F%A7%99%20The%20Registry-95ED27.svg?style=flat)](https://github.com/the-w1zard/the-registry) <a href="https://www.npmjs.com/package/@the-w1zard/the-registry"><img src="../icons/icons/npm.png" alt="app_store" width="20" height="20"></a>
+- [![🧙 THE WIZARD SIGNALS](https://img.shields.io/badge/%F0%9F%A7%99The%20Wizard%20Signals-545454.svg?style=flat)](https://github.com/the-w1zard/signals) <a href="https://www.npmjs.com/package/@the-w1zard/signals"><img src="../icons/icons/npm.png" alt="app_store" width="20" height="20"></a>
 - [![🧙 THE WIZARD](https://img.shields.io/badge/%F0%9F%A7%99%20Coming%20Soon:%20The%20Wizard%20Ed.-95ED27.svg?style=flat)](https://github.com/the-w1zard)
-- [![🧙 SOLUTIONS](https://img.shields.io/badge/%F0%9F%A7%99%20Solutions-545454.svg?style=flat)](https://github.com/the-w1zard/solutions) <a href="https://www.npmjs.com/package/@the-w1zard/solutions"><img src="./icons/npm.png" alt="solutions" width="20" height="20"></a>
-- [![🧙 HLC](https://img.shields.io/badge/%F0%9F%A7%99%20HLC-95ED27.svg?style=flat)](https://github.com/the-w1zard/hlc) <a href="https://www.npmjs.com/package/@the-w1zard/hlc"><img src="./icons/npm.png" alt="hlc" width="20" height="20"></a>
+- [![🧙 SOLUTIONS](https://img.shields.io/badge/%F0%9F%A7%99%20Solutions-545454.svg?style=flat)](https://github.com/the-w1zard/solutions) <a href="https://www.npmjs.com/package/@the-w1zard/solutions"><img src="../icons/icons/npm.png" alt="solutions" width="20" height="20"></a>
+- [![🧙 HLC](https://img.shields.io/badge/%F0%9F%A7%99%20HLC-95ED27.svg?style=flat)](https://github.com/the-w1zard/hlc) <a href="https://www.npmjs.com/package/@the-w1zard/hlc"><img src="../icons/icons/npm.png" alt="hlc" width="20" height="20"></a>
 </p>
 <p align="left">The goal? To remove all friction, from everything.</p>
-</div>
-<br clear="right">
+<h4>*shrugs*... I don't know what to tell you man.</h4>
+<h4>It's not my fault, they suck...</h4>
+
 
 
 
